@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Space+Grotesk:wght@400;600;700&display=swap');
+
+:root {
+  --surface-0: #f5f1eb;
+  --surface-1: #ffffff;
+  --surface-2: #efe7dd;
+  --text-strong: #1b1b1f;
+  --text-default: #3a3a44;
+  --text-muted: #6f6f7c;
+  --border-soft: rgba(27, 27, 31, 0.12);
+  --accent-1: #17b0a4;
+  --accent-2: #f3a834;
+  --accent-soft: rgba(23, 176, 164, 0.15);
+  --accent-glow: rgba(23, 176, 164, 0.2);
+  --shadow-soft: 0 18px 40px rgba(21, 23, 30, 0.08);
+  --font-title: 'Fraunces', serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+
+  font: 16px/1.6 var(--font-body);
+  color: var(--text-default);
+  background: var(--surface-0);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: radial-gradient(circle at top, #fff6e6 0%, #f5f1eb 45%, #eef5f3 100%);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
